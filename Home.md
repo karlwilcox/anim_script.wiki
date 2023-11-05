@@ -1,0 +1,3 @@
+Anim_script aims to simplify the creation of simple 2D animations using sprites and sounds. A script is written, in a largely readable English language that is then read and executed by a Processing language [(processing.org](https://processing.org/) Java program. There is no need to write any Processing code.
+
+The script file (typically just called “script.txt”) contains semi-structured text that describes [scenes](scenes), triggers, conditions and actions.
