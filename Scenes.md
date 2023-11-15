@@ -50,3 +50,16 @@ If you want to override this behaviour (for example, if you have an infrequently
 
 This should be placed under the same trigger that stops the scene, before the stop command. Next time the scene is run the resource will be reloaded.
 
+## Resource Tags
+
+It is safe to re-use resource tag names in different scenes as they will silently have the scene's own tag and a colon prefixed to them, hence the tag "cloud" within the scene "rainy-sky" can be safely used alongside the same tag in the "sunny-sky" scene, each reference to the tag will be restricted to that in the named scene.
+
+It is also possible to refer to resources loaded at the top level within scenes, just use their usual tag names. The program will look first for local tags (within the scene), then top level tags. Hence local tags will "hide" top-level tags - if you really want to access a top-level tag that is hidden by a local one (not a recommended practice!) this can be done by putting a colon (:) in front of the tag name.
+
+The pre-fixing of scene names means that it is also possible to refer to resource tags from other scenes, for example we can say:
+
+`
+hide sunny-sky:cloud
+`
+
+from within the rainy-sky scene; although I recommend only very careful use of this - if the other scene isn't running its resources will not be accessible.
