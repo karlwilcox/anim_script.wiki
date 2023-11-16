@@ -12,7 +12,7 @@ To end a scene, just start a new one, or put on a line on its own:
 
 `Endscene`
 
-(Any actions following the end of the scene will be part of the “top level” set of actions and run automatically).
+(Any actions that are not within a named scene will be part of the “top level” set of actions and run automatically).
 
 ## Running Scenes
 
